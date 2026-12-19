@@ -1,174 +1,97 @@
-<h1 align="center">Hi, I'm Motasem Al-Mobayyed 👋</h1>
-<h3 align="center">Senior Backend Engineer | AI Systems Architect | Python, Django & Flet Mobile</h3>
+<h1 align="center">Motasem Al-Mobayyed</h1>
+<h3 align="center">Backend Software Engineer · Python & Django · Offline-first Android apps</h3>
 
 <p align="center">
-  <b>I turn business requirements into production-ready backends, AI workflows and mobile apps.</b>
+  I design and ship reliable backends: simplest safe design first, then build, deploy and monitor.<br />
+  <sub>Gaza, Palestine · Remote · Open to contract and full-time work</sub>
 </p>
 
 <p align="center">
-  <a href="mailto:motasemalmobayyed@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://motasem20007204978.github.io/CV/"><img src="https://img.shields.io/badge/Portfolio_site-3ddc97?style=for-the-badge&logoColor=06261a&labelColor=0b1411" alt="Portfolio" /></a>
   <a href="https://wa.me/972597204978"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="mailto:motasemalmobayyed@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://t.me/M3tsm_anwr"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://linkedin.com/in/motasem-mbyd"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=motasem20007204978&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+  <a href="https://khamsat.com/user/motasem_anwar">Khamsat</a> ·
+  <a href="https://mostaql.com/u/Motasem2000">Mostaql</a> ·
+  <a href="https://www.forlanso.com/ar/motasem-al-mobayyed">Forlanso</a> ·
+  <a href="https://www.hackerrank.com/eng_motasem2000">HackerRank</a> ·
+  <a href="https://x.com/MotasemMobayyed">X</a>
 </p>
+
+<div dir="rtl" align="center">
+  <sub>مهندس Backend بـ Python و Django، أصمّم الأنظمة وأنشرها وأراقبها. <a href="https://motasem20007204978.github.io/CV/">موقع البورتفوليو بالعربية</a></sub>
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## ⚡ Results, measured
 
-Senior Backend Engineer with **3+ years of hands-on experience**, focused on **system design** with
-**Python** and **Django**: explicit trade-offs across **caching, concurrency, search and security**.
+| 🧮 **11 → 0** | ⏱️ **127 → 37 ms** | 🗂️ **100,000+** | ☁️ **2 GB** |
+|:---:|:---:|:---:|:---:|
+| homepage DB queries after caching | homepage response time | records extracted into a normalized DB | resumable direct-to-S3 uploads |
 
-I deliver **RESTful APIs** and **AI agentic workflows** to production with **PostgreSQL**, **Redis**,
-**Docker**, **Nginx** and **CI/CD**, and build **Android apps** with **Flet**.
+<sub>Performance figures were measured on generated data, not client data.</sub>
 
-I own work end-to-end, from **requirements** and **data modeling** to **deployment** and **monitoring**.
-Currently I'm the sole developer of a live Arabic/RTL school platform as a volunteer at
-**Algommaryya School to Revive Science**.
+---
 
-### 🤝 How I Can Help You
+## 🤝 What I build for you
 
 | You need | I deliver |
 |---|---|
 | 🚀 A product backend | Secure, documented REST APIs with Django & DRF |
-| 🤖 AI inside your workflow | LLM integrations, AI agents and MCP servers |
-| ⚡ A faster system | Query optimization, indexing and Redis caching |
-| 💬 Real-time and messaging | WebSockets, notifications and WhatsApp Flows |
-| 📱 A mobile app | Offline-first Android apps with Arabic/RTL support |
+| 🤖 AI inside your workflow | LLM integrations and MCP servers, with human approval before anything goes live |
+| ⚡ A faster system | Measured query optimization, indexing and Redis caching |
+| 💬 Real-time and messaging | WebSockets, notifications, WhatsApp Flows and Telegram bots |
+| 📱 A mobile app | Offline-first Android apps (Flet or Flutter) with Arabic/RTL support |
 | 🕸️ Data at scale | Web scraping and automation pipelines |
+| 🛠️ Deployment | Docker, Nginx, Cloudflare, monitoring and runbooks |
 
-📫 **Contact & Profiles**
+**How I work:** design first · measure before optimizing · think through failure points before launch · human control over AI · document the decisions.
+I use AI coding tools to move faster and review every output myself for logic, security and business-rule mistakes.
 
-- **Email:** motasemalmobayyed@gmail.com
-- **LinkedIn:** https://linkedin.com/in/motasem-mbyd
-- **GitHub:** https://github.com/Motasem20007204978
-- **X (Twitter):** https://x.com/MotasemMobayyed
-- **Telegram:** https://t.me/M3tsm_anwr
-- **WhatsApp:** https://wa.me/972597204978
-- **HackerRank:** https://www.hackerrank.com/eng_motasem2000
+---
 
-📍 **Location:** Gaza, Palestine
+## 🏗️ Featured: Alghommaria School Platform &nbsp;<a href="https://alghommaria.org/"><img src="https://img.shields.io/badge/live-alghommaria.org-1a4731?style=flat-square" alt="live" /></a>
 
-💼 **Availability:** Open to full-time, contract, and remote backend roles
+A live Arabic (RTL) school platform that I designed, built and deployed alone (volunteer).
+
+- Redis cache-aside with a database fallback: homepage queries **11 → 0**, response **127 → 37 ms**.
+- Resumable direct-to-S3 uploads up to **2 GB** with user-bound, short-lived tokens.
+- MCP server where AI-agent suggestions need admin approval before going live.
+- Hybrid locking (SHA-256 row fingerprint + `select_for_update`) so editors cannot overwrite each other.
+
+`Django` `DRF` `HTMX` `PostgreSQL` `Redis` `S3` `Docker` `Nginx` `Cloudflare` `Coolify`
+
+[Case study](https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/alghommaria-school-platform/README.md) · [Visit the site](https://alghommaria.org/)
+
+---
+
+## 📂 More work
+
+| Project | What it is |
+|---|---|
+| 💊 [Dawak Platform](https://dawakapp.com/) | Real-time pharmacy discovery SaaS: AI medicine recognition, ranked WhatsApp dispatch, OpenTelemetry, circuit breakers (client work, architecture only) |
+| 📖 Quran Center App | Offline-first Android app with conflict-safe SQLite ↔ PostgreSQL sync and an in-app updater |
+| 🕌 Azkar App | Android app with remote content, offline prayer times and typo-tolerant Arabic search |
+| 📚 Rawdat Al-Mutoon *(in development)* | Offline-first Flutter app for scholarly texts, with Ed25519-signed text updates |
+| 🌐 [Social Media API](https://github.com/Motasem20007204978/Social_Media_API) | Posts, real-time chat and notifications with JWT/OAuth, Redis and Celery |
+| 🕸️ Scraping pipelines | 100,000+ records, extraction time cut by over 60% |
+
+Every case study with architecture diagrams: [portfolio on GitHub](https://github.com/Motasem20007204978/CV/tree/master/portfolio/projects) · [role-focused CVs (PDF)](https://github.com/Motasem20007204978/CV/tree/master/cvs)
 
 ---
 
 ## 🧠 Core Expertise
 
-- **System Design:** Caching & invalidation, concurrency control, indexing, search, upload security, trade-off analysis
-- **Backend Development:** Python, Django, Django REST Framework, HTMX, SQLAlchemy
-- **AI Systems:** OpenAI & Anthropic integration, PydanticAI, CrewAI, Model Context Protocol (MCP)
-- **Databases:** PostgreSQL, SQLite, schema design, query optimization, offline-first sync
-- **Asynchronous & Real-Time:** Celery, Redis, message queues, WebSockets
-- **Security:** JWT, OAuth, OTP, RBAC, rate limiting, PII encryption
-- **DevOps & Deployment:** Docker, Gunicorn, Nginx, Cloudflare, Coolify, GitHub Actions, Linux
-- **Observability:** OpenTelemetry, Prometheus, Grafana, Loki, Jaeger
-- **Mobile:** Flet, Android builds, in-app auto-updates, Arabic/RTL UI
-- **Automation & Scraping:** Selenium, BeautifulSoup, multiprocessing, APIs
-
----
-
-## 🏗️ Selected Projects
-
-### 💊 Dawak Platform – Real-Time Pharmacy Discovery SaaS
-**Role:** Backend Engineer
-**Tech:** Python, Django, PostgreSQL, Redis, Celery, WebSockets, Twilio, AWS S3, n8n, Docker
-
-- Architected a multi-tenant platform and owned its production deployment.
-- Engineered AI-powered medicine recognition with OpenAI and Anthropic SDKs.
-- Built multi-channel order dispatch through WhatsApp Flows, with atomic claiming via Redis.
-- Developed GPS-based pharmacy ranking, with observability and circuit breakers for resilience.
-
----
-
-### 🏫 Algommaryya School Platform (Volunteer)
-**Role:** Backend Developer
-**Tech:** Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Docker, Nginx, Cloudflare, Coolify, MCP
-
-- Took an Arabic/RTL school website, admin CMS and REST API from prototype to live deployment.
-- Cut homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data).
-- Added an MCP interface where AI agents propose content and an admin approves it before it goes live.
-- Delivered resumable direct-to-S3 uploads for files up to **2 GB**.
-
----
-
-### 📖 Quran Center Attendance & Evaluation App
-**Role:** Full-Stack Developer
-**Tech:** Python, Flet, SQLAlchemy, SQLite, PostgreSQL, Domain-Driven Design, Android
-
-- Built an offline-first app for teachers, admins and parents.
-- Designed conflict-safe, two-way sync between SQLite and PostgreSQL.
-- Shipped an Android distribution pipeline with an in-app auto-updater.
-
----
-
-### 🕌 Azkar Devotional App
-**Role:** Mobile Developer
-**Tech:** Python, Flet, Android, S3-compatible Storage, pytest
-
-- Rebuilt a Kivy prototype in Flet to fix Arabic right-to-left layout.
-- Added offline, location-based prayer times with typo-tolerant city search.
-- Made content server-published, so new content needs no app release.
-
----
-
-### 🌐 Social Media Platform API
-**Role:** Lead Backend Developer
-**Tech:** Django, DRF, Redis, Celery, Docker, Gunicorn, Nginx, JWT, OAuth, Prometheus
-
-- Architected a secure, scalable API supporting posts, real-time chat and notifications.
-- Implemented JWT and OAuth authentication.
-- Improved performance with Redis caching and background tasks.
-
----
-
-### 🍔 Food Delivery Management System
-**Role:** Backend Developer
-**Tech:** Django, DRF, PostgreSQL, Redis, Celery, Urway Payment API
-
-- Built a high-performance backend for orders, restaurants, and payments.
-- Implemented multi-role RBAC and OTP-based authentication.
-- Integrated secure online payments and geo-based targeting.
-
----
-
-<details>
-<summary><b>📂 More Projects</b></summary>
-
-<br />
-
-### Leads Management System (B2B)
-**Role:** Backend Developer
-**Tech:** Django, DRF, PostgreSQL, Redis, Celery
-
-- Developed a scalable lead management API with payments and RBAC.
-- Built automated lead validation, prioritization, and allocation workflows.
-
-### Drug Store Management System API
-**Role:** Lead Backend Developer
-**Tech:** Django, DRF, Redis, Celery, WebSockets, HTML, CSS, JavaScript, PyScript
-
-- Designed secure APIs for inventory, orders, users and notifications.
-- Enabled real-time updates using WebSockets.
-
-### Automation & Web Scraping Systems
-**Role:** Python Developer
-**Tech:** Python, Selenium, BeautifulSoup, Multiprocessing, SQLite
-
-- Extracted **100,000+ business records**, cutting extraction time by over **60%** with multiprocessing.
-- Built scrapers for dynamic websites, producing PDF files and structured JSON datasets.
-
-### TechCare System
-**Role:** Web Developer
-**Tech:** Django, Wagtail CMS, Gunicorn, Nginx
-
-- Improved SEO and responsive UI, and refactored the Django architecture.
-
-</details>
+- **System design:** caching & invalidation, concurrency control, indexing, search, upload security, trade-off analysis
+- **Backend:** Python, Django, DRF, HTMX, SQLAlchemy · **AI:** OpenAI & Anthropic SDKs, MCP, PydanticAI, CrewAI
+- **Data:** PostgreSQL, SQLite, Redis, Celery, WebSockets · **Security:** JWT, OAuth, OTP, RBAC, rate limiting, PII encryption
+- **DevOps:** Docker, Nginx, Cloudflare, Coolify, GitHub Actions · **Observability:** OpenTelemetry, Prometheus, Grafana, Loki
+- **Mobile:** Flet, Flutter (AI-directed), Android builds, in-app updates, Arabic/RTL UI
 
 ---
 
