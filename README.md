@@ -1,5 +1,5 @@
 <h1 align="center">Motasem Al-Mobayyed</h1>
-<h3 align="center">Backend Software Engineer · Python & Django · Offline-first Android apps</h3>
+<h3 align="center">System Design Architect · Backend (Python &amp; Django) · Offline-first Android apps</h3>
 
 <p align="center">
   I design and ship reliable backends: simplest safe design first, then build, deploy and monitor.<br />
@@ -76,9 +76,10 @@ A live Arabic (RTL) school platform that I designed, built and deployed alone (v
 |---|---|
 | 💊 [Dawak Platform](https://dawakapp.com/) | Real-time pharmacy discovery SaaS: AI medicine recognition, ranked WhatsApp dispatch, OpenTelemetry, circuit breakers (client work, architecture only) |
 | 📖 Quran Center App | Offline-first Android app with conflict-safe SQLite ↔ PostgreSQL sync and an in-app updater |
-| 🕌 Azkar App | Android app with remote content, offline prayer times and typo-tolerant Arabic search |
+| 🕌 [Azkar App](https://github.com/Motasem20007204978/azkar-ghommaryya) | Android app with remote content, offline prayer times and typo-tolerant Arabic search |
 | 📚 Rawdat Al-Mutoon *(in development)* | Offline-first Flutter app for scholarly texts, with Ed25519-signed text updates |
 | 🌐 [Social Media API](https://github.com/Motasem20007204978/Social_Media_API) | Posts, real-time chat and notifications with JWT/OAuth, Redis and Celery |
+| 💊 [Drug Store Management System](https://github.com/Motasem20007204978/Drug_Store_MS_Project) | Drug inventory, orders and notifications API with token auth, RBAC, WebSockets and Swagger UI |
 | 🕸️ Scraping pipelines | 100,000+ records, extraction time cut by over 60% |
 
 Every case study with architecture diagrams: [portfolio on GitHub](https://github.com/Motasem20007204978/CV/tree/master/portfolio/projects) · [role-focused CVs (PDF)](https://github.com/Motasem20007204978/CV/tree/master/cvs)
