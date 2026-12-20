@@ -7,7 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://motasem20007204978.github.io/CV/"><img src="https://img.shields.io/badge/Portfolio_site-3ddc97?style=for-the-badge&logoColor=06261a&labelColor=0b1411" alt="Portfolio" /></a>
+  <a href="https://motasem20007204978.github.io/"><img src="https://img.shields.io/badge/Portfolio_site-3ddc97?style=for-the-badge&logoColor=06261a&labelColor=0b1411" alt="Portfolio" /></a>
+  <a href="https://motasem20007204978.github.io/en/"><img src="https://img.shields.io/badge/English-0b1411?style=for-the-badge&logoColor=3ddc97" alt="English edition" /></a>
   <a href="https://wa.me/972597204978"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <a href="mailto:motasemalmobayyed@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://t.me/M3tsm_anwr"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
@@ -23,7 +24,7 @@
 </p>
 
 <div dir="rtl" align="center">
-  <sub>مهندس Backend بـ Python و Django، أصمّم الأنظمة وأنشرها وأراقبها. <a href="https://motasem20007204978.github.io/CV/">موقع البورتفوليو بالعربية</a></sub>
+  <sub>مهندس Backend بـ Python و Django، أصمّم الأنظمة وأنشرها وأراقبها. <a href="https://motasem20007204978.github.io/">موقع البورتفوليو بالعربية</a></sub>
 </div>
 
 ---
@@ -75,9 +76,10 @@ A live Arabic (RTL) school platform that I designed, built and deployed alone (v
 | Project | What it is |
 |---|---|
 | 💊 [Dawak Platform](https://dawakapp.com/) | Real-time pharmacy discovery SaaS: AI medicine recognition, ranked WhatsApp dispatch, OpenTelemetry, circuit breakers (client work, architecture only) |
-| 📖 Quran Center App | Offline-first Android app with conflict-safe SQLite ↔ PostgreSQL sync and an in-app updater |
+| 📖 [Quran Center App](https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/quran-center-app/README.md) | Offline-first Android app (volunteer) with conflict-safe SQLite ↔ PostgreSQL sync and an in-app updater; screenshots use sample data |
 | 🕌 [Azkar App](https://github.com/Motasem20007204978/azkar-ghommaryya) | Android app with remote content, offline prayer times and typo-tolerant Arabic search |
-| 📚 Rawdat Al-Mutoon *(in development)* | Offline-first Flutter app for scholarly texts, with Ed25519-signed text updates |
+| 📚 [Rawdat Al-Mutoon](https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/rawdat-al-mutoon/README.md) *(in development)* | Offline-first Flutter app for scholarly texts, with Ed25519-signed text updates |
+| 📝 [Notes App (Flutter)](https://github.com/Motasem20007204978/note_taking_app_with_flutter) | 2022 university course project: offline notes stored in SQLite with `sqflite` |
 | 🌐 [Social Media API](https://github.com/Motasem20007204978/Social_Media_API) | Posts, real-time chat and notifications with JWT/OAuth, Redis and Celery |
 | 💊 [Drug Store Management System](https://github.com/Motasem20007204978/Drug_Store_MS_Project) | Drug inventory, orders and notifications API with token auth, RBAC, WebSockets and Swagger UI |
 | 🕸️ Scraping pipelines | 100,000+ records, extraction time cut by over 60% |
@@ -92,7 +94,7 @@ Every case study with architecture diagrams: [portfolio on GitHub](https://githu
 - **Backend:** Python, Django, DRF, HTMX, SQLAlchemy · **AI:** OpenAI & Anthropic SDKs, MCP, PydanticAI, CrewAI
 - **Data:** PostgreSQL, SQLite, Redis, Celery, WebSockets · **Security:** JWT, OAuth, OTP, RBAC, rate limiting, PII encryption
 - **DevOps:** Docker, Nginx, Cloudflare, Coolify, GitHub Actions · **Observability:** OpenTelemetry, Prometheus, Grafana, Loki
-- **Mobile:** Flet, Flutter (AI-directed), Android builds, in-app updates, Arabic/RTL UI
+- **Mobile:** Flet, Flutter (a 2022 university notes app by hand; Rawdat Al-Mutoon AI-directed), Android builds, in-app updates, Arabic/RTL UI
 
 ---
 
