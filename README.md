@@ -74,7 +74,7 @@ I use AI coding tools to move faster and review every output myself for logic, s
 
 ## ⭐ What clients say
 
-> **5.0 ★ from 7 reviews on [Khamsat](https://khamsat.com/user/motasem_anwar)** (quoted in the original Arabic)
+> **5.0 ★ from 7 reviews on [Khamsat](https://khamsat.com/user/motasem_anwar/reviews)** (quoted in the original Arabic)
 
 <div dir="rtl">
 
