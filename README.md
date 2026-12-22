@@ -19,8 +19,9 @@
   <a href="https://khamsat.com/user/motasem_anwar">Khamsat</a> ·
   <a href="https://mostaql.com/u/Motasem2000">Mostaql</a> ·
   <a href="https://www.forlanso.com/ar/motasem-al-mobayyed">Forlanso</a> ·
+  <a href="https://www.fiverr.com/s/YLeq3vl">Fiverr</a> ·
   <a href="https://www.hackerrank.com/eng_motasem2000">HackerRank</a> ·
-  <a href="https://x.com/MotasemMobayyed">X</a>
+  <a href="https://x.com/m3tsm_anwr">X</a>
 </p>
 
 <div dir="rtl" align="center">
@@ -56,6 +57,38 @@ I use AI coding tools to move faster and review every output myself for logic, s
 
 ---
 
+## 💼 Experience
+
+| Role | Where | When |
+|---|---|---|
+| **Backend Engineer** | MOHAMMED TARFA LIMITED: [Dawak](https://dawakapp.com/) and [Chmala](https://chmala.com/) | Sep 2025 – Oct 2026 |
+| **Backend & Mobile Developer** *(volunteer)* | Algommaryya School · [alghommaria.org](https://alghommaria.org/) | Jul 2026 – present |
+| **Full-Stack Developer** | [TechCare](https://techcare.health/) | Jan 2025 – Feb 2025 |
+| **Backend Engineer & System Architect** | Freelance / client projects (food delivery, B2B leads) | Mar 2023 – Jun 2026 |
+
+**At MOHAMMED TARFA LIMITED:** medicine search and sequential pharmacy dispatch (Django, DRF, Celery, Redis) · pharmacy ranking and inactivation algorithms · WhatsApp Cloud API with HMAC-verified webhooks · intent-based ads engine · AI medicine validation · HMAC-secured Dawak ↔ Chmala sync bridge · PostgreSQL trigram search · Docker, Fly.io and Coolify deployments.
+
+**At TechCare:** restructured a Django/Wagtail health platform, built an AI meal-photo analyzer API (Gemini), and improved the frontend and SEO.
+
+---
+
+## ⭐ What clients say
+
+> **5.0 ★ from 7 reviews on [Khamsat](https://khamsat.com/user/motasem_anwar)** (quoted in the original Arabic)
+
+<div dir="rtl">
+
+| | |
+|---|---|
+| «فاهم وأمين ومحترف في موضوع django apis. أنصح به بشدة» | — Yousef Z. |
+| «شغل احترافي وشخص امين اشكرك جدا جدا» | — Munzer K. |
+| «شخص طيب ومتعاون وفاهم في عمله» | — سلطان ا. |
+| «الله يعطيه العافية خدمة سريعة وممتازة» | — Itana C. |
+
+</div>
+
+---
+
 ## 🏗️ Featured: Alghommaria School Platform &nbsp;<a href="https://alghommaria.org/"><img src="https://img.shields.io/badge/live-alghommaria.org-1a4731?style=flat-square" alt="live" /></a>
 
 A live Arabic (RTL) school platform that I designed, built and deployed alone (volunteer).
@@ -75,13 +108,15 @@ A live Arabic (RTL) school platform that I designed, built and deployed alone (v
 
 | Project | What it is |
 |---|---|
-| 💊 [Dawak Platform](https://dawakapp.com/) | Real-time pharmacy discovery SaaS: AI medicine recognition, ranked WhatsApp dispatch, OpenTelemetry, circuit breakers (client work, architecture only) |
+| 💊 [Dawak](https://dawakapp.com/) & [Chmala](https://chmala.com/) | Pharmacy discovery platform and pharmacist system: AI medicine validation, sequential WhatsApp dispatch, HMAC sync bridge (work experience, architecture only) |
+| 🍽️ Food Delivery API *(client, private code)* | Restaurants, customers and deliveries: orders, wallets, SMS OTP, real-time chats, Prometheus and Jaeger tracing (Backend Engineer & System Architect) |
+| 📈 Leads Marketplace API *(client, private code)* | Lead data filtered by field, country and price, OTP auth, customer and staff panels, real-time notifications (Backend Engineer & System Architect) |
 | 📖 [Quran Center App](https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/quran-center-app/README.md) | Offline-first Android app (volunteer) with conflict-safe SQLite ↔ PostgreSQL sync and an in-app updater; screenshots use sample data |
 | 🕌 [Azkar App](https://github.com/Motasem20007204978/azkar-ghommaryya) | Android app with remote content, offline prayer times and typo-tolerant Arabic search |
 | 📚 [Rawdat Al-Mutoon](https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/rawdat-al-mutoon/README.md) *(in development)* | Offline-first Flutter app for scholarly texts, with Ed25519-signed text updates |
 | 📝 [Notes App (Flutter)](https://github.com/Motasem20007204978/note_taking_app_with_flutter) | 2022 university course project: offline notes stored in SQLite with `sqflite` |
 | 🌐 [Social Media API](https://github.com/Motasem20007204978/Social_Media_API) | Posts, real-time chat and notifications with JWT/OAuth, Redis and Celery |
-| 💊 [Drug Store Management System](https://github.com/Motasem20007204978/Drug_Store_MS_Project) | Drug inventory, orders and notifications API with token auth, RBAC, WebSockets and Swagger UI |
+| 💊 [Drug Store Management System](https://github.com/Motasem20007204978/Drug_Store_MS_Project) | Graduation project (2023): drug inventory, orders and notifications API with token auth, RBAC, WebSockets and Swagger UI |
 | 🕸️ Scraping pipelines | 100,000+ records, extraction time cut by over 60% |
 
 Every case study with architecture diagrams: [portfolio on GitHub](https://github.com/Motasem20007204978/CV/tree/master/portfolio/projects) · [role-focused CVs (PDF)](https://github.com/Motasem20007204978/CV/tree/master/cvs)
