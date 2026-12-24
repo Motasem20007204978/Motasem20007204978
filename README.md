@@ -62,10 +62,10 @@ I use AI coding tools to move faster and review every output myself for logic, s
 
 | Role | Where | When |
 |---|---|---|
-| **Backend Engineer** | MOHAMMED TARFA LIMITED: [Dawak](https://dawakapp.com/) and [Chmala](https://chmala.com/) | Sep 2025 – Oct 2026 |
 | **Backend & Mobile Developer** *(volunteer)* | Algommaryya School · [alghommaria.org](https://alghommaria.org/) | Jul 2026 – present |
-| **Full-Stack Developer** | [TechCare](https://techcare.health/) | Jan 2025 – Feb 2025 |
+| **Backend Engineer** | MOHAMMED TARFA LIMITED: [Dawak](https://dawakapp.com/) and [Chmala](https://chmala.com/) | Sep 2025 – Oct 2026 |
 | **Backend Engineer & System Architect** | Freelance: client projects (food delivery, leads marketplace) | Mar 2023 – Jan 2026 |
+| **Full-Stack Developer** | [TechCare](https://techcare.health/) | Jan 2025 – Feb 2025 |
 
 **At MOHAMMED TARFA LIMITED:** medicine search and sequential pharmacy dispatch (Django, DRF, Celery, Redis) · pharmacy ranking and inactivation algorithms · WhatsApp Cloud API with HMAC-verified webhooks · intent-based ads engine · AI medicine validation · HMAC-secured Dawak ↔ Chmala sync bridge · PostgreSQL trigram search · Docker, Fly.io and Coolify deployments.
 
