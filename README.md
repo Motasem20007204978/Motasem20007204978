@@ -1,5 +1,6 @@
-<h1 align="center">Motasem Al-Mobayyed</h1>
-<h3 align="center">System Design Architect · Backend (Python &amp; Django) · Offline-first Android apps</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:0b1411,100:3ddc97&text=Motasem%20Al-Mobayyed&fontColor=e8efe9&fontSize=42&fontAlignY=38&desc=Backend%20Engineer%20%C2%B7%20System%20Design%20%C2%B7%20Python%20%26%20Django&descAlignY=62&descSize=16" alt="Motasem Al-Mobayyed: Backend Engineer, System Design, Python and Django" width="100%" />
+</p>
 
 <p align="center">
   I design and ship reliable backends: simplest safe design first, then build, deploy and monitor.<br />
@@ -220,4 +221,8 @@ System design • Clean architecture • AI agentic workflows • Reliable autom
 <p align="center">
   <b>Have a project in mind? Let's talk.</b><br /><br />
   <a href="mailto:motasemalmobayyed@gmail.com"><img src="https://img.shields.io/badge/Start_a_Project-0e75b6?style=for-the-badge" alt="Start a Project" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:3ddc97,100:0b1411" alt="" width="100%" />
 </p>
