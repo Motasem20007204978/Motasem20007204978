@@ -110,7 +110,7 @@ A live Arabic (RTL) school platform that I designed, built and deployed alone (v
 | Project | What it is |
 |---|---|
 | 💊 [Dawak](https://dawakapp.com/) & [Chmala](https://chmala.com/) | Pharmacy discovery platform and pharmacist system: AI medicine validation, sequential WhatsApp dispatch, HMAC sync bridge (work experience, architecture only) |
-| 🍽️ Food Delivery API *(client, private code)* | Restaurants, customers and deliveries: orders, wallets, SMS OTP, real-time chats, Prometheus and Jaeger tracing (Backend Engineer) |
+| 🍽️ Food Delivery API *(client, private code)* | Restaurants, customers and deliveries: orders, wallets, SMS OTP, real-time chats; later added Prometheus, Alertmanager and Jaeger monitoring as my own improvement (Backend Engineer) |
 | 📈 Leads Marketplace API *(client, private code)* | Lead data filtered by field, country and price, OTP auth, customer and staff panels, real-time notifications (Backend Engineer) |
 | 📖 [Quran Center App](https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/quran-center-app/README.md) | Offline-first Android app (volunteer) with conflict-safe SQLite ↔ PostgreSQL sync and an in-app updater; screenshots use sample data |
 | 🕌 [Azkar App](https://github.com/Motasem20007204978/azkar-ghommaryya) | Android app with remote content, offline prayer times and typo-tolerant Arabic search |
