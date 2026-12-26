@@ -65,9 +65,9 @@ I use AI coding tools to move faster and review every output myself for logic, s
 | **Backend & Mobile Developer** *(volunteer)* | Algommaryya School · [alghommaria.org](https://alghommaria.org/) | Jul 2026 – present |
 | **Backend Engineer** | MOHAMMED TARFA LIMITED: [Dawak](https://dawakapp.com/) and [Chmala](https://chmala.com/) | Sep 2025 – Oct 2026 |
 | **Full-Stack Developer** | [TechCare](https://techcare.health/) | Jan 2025 – Feb 2025 |
-| **Backend Engineer & System Architect** | Freelance: client projects (food delivery, leads marketplace) | Mar 2023 – Aug 2024 |
+| **Backend Engineer** | Freelance: client projects (food delivery, leads marketplace) | Mar 2023 – Aug 2024 |
 
-**At MOHAMMED TARFA LIMITED:** medicine search and sequential pharmacy dispatch (Django, DRF, Celery, Redis) · pharmacy ranking and inactivation algorithms · WhatsApp Cloud API with HMAC-verified webhooks · intent-based ads engine · AI medicine validation · HMAC-secured Dawak ↔ Chmala sync bridge · PostgreSQL trigram search · Docker, Fly.io and Coolify deployments.
+**At MOHAMMED TARFA LIMITED:** medicine search and sequential pharmacy dispatch (Django, DRF, Celery, Redis) · pharmacy ranking and inactivation algorithms · WhatsApp Cloud API with HMAC-verified webhooks · intent-based ads engine · AI medicine validation · HMAC-secured Dawak ↔ Chmala sync bridge · PostgreSQL trigram search · observability I set up myself (OpenTelemetry/Jaeger, Prometheus, Grafana dashboards and alert rules) used to trace failed requests and workflows · Docker, Fly.io and Coolify deployments.
 
 **At TechCare:** restructured a Django/Wagtail health platform, built an AI meal-photo analyzer API (Gemini), a recipe scraper for Atyab Tabkha (Selenium, multiprocessing), and improved the frontend and SEO.
 
@@ -110,8 +110,8 @@ A live Arabic (RTL) school platform that I designed, built and deployed alone (v
 | Project | What it is |
 |---|---|
 | 💊 [Dawak](https://dawakapp.com/) & [Chmala](https://chmala.com/) | Pharmacy discovery platform and pharmacist system: AI medicine validation, sequential WhatsApp dispatch, HMAC sync bridge (work experience, architecture only) |
-| 🍽️ Food Delivery API *(client, private code)* | Restaurants, customers and deliveries: orders, wallets, SMS OTP, real-time chats, Prometheus and Jaeger tracing (Backend Engineer & System Architect) |
-| 📈 Leads Marketplace API *(client, private code)* | Lead data filtered by field, country and price, OTP auth, customer and staff panels, real-time notifications (Backend Engineer & System Architect) |
+| 🍽️ Food Delivery API *(client, private code)* | Restaurants, customers and deliveries: orders, wallets, SMS OTP, real-time chats; later added Prometheus, Alertmanager and Jaeger monitoring as my own improvement (Backend Engineer) |
+| 📈 Leads Marketplace API *(client, private code)* | Round-robin lead distribution with balance and daily caps, automated lead quality checks (duplicates, VPN IPs, IP-to-phone country match), lead data filtered by field, country and price, OTP auth, customer and staff panels, real-time notifications (Backend Engineer) |
 | 📖 [Quran Center App](https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/quran-center-app/README.md) | Offline-first Android app (volunteer) with conflict-safe SQLite ↔ PostgreSQL sync and an in-app updater; screenshots use sample data |
 | 🕌 [Azkar App](https://github.com/Motasem20007204978/azkar-ghommaryya) | Android app with remote content, offline prayer times and typo-tolerant Arabic search |
 | 📚 [Rawdat Al-Mutoon](https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/rawdat-al-mutoon/README.md) *(in development)* | Offline-first Flutter app for scholarly texts, with Ed25519-signed text updates |
