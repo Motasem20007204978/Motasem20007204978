@@ -56,6 +56,8 @@
 **How I work:** design first · measure before optimizing · think through failure points before launch · human control over AI · document the decisions.
 I use AI coding tools to move faster and review every output myself for logic, security and business-rule mistakes.
 
+📚 **Currently learning:** AI engineering: machine learning and model fundamentals, RAG, semantic search and LLM output evaluation.
+
 ---
 
 ## 💼 Experience
