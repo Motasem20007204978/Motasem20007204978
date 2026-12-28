@@ -100,6 +100,7 @@ A live Arabic (RTL) school platform that I designed, built and deployed alone (v
 - Resumable direct-to-S3 uploads up to **2 GB** with user-bound, short-lived tokens.
 - MCP server where AI-agent suggestions need admin approval before going live.
 - Hybrid locking (SHA-256 row fingerprint + `select_for_update`) so editors cannot overwrite each other.
+- Load-tested a local 2-core copy of the stack on generated data with **Locust** and Claude Code: 100 simultaneous visitors at a **91 ms** p95 with no errors.
 
 `Django` `DRF` `HTMX` `PostgreSQL` `Redis` `S3` `Docker` `Nginx` `Cloudflare` `Coolify`
 
@@ -131,7 +132,7 @@ Every case study with architecture diagrams: [portfolio on GitHub](https://githu
 - **System design:** caching & invalidation, concurrency control, indexing, search, upload security, trade-off analysis
 - **Backend:** Python, Django, DRF, HTMX, SQLAlchemy · **AI:** OpenAI & Anthropic SDKs, MCP, PydanticAI, CrewAI
 - **Data:** PostgreSQL, SQLite, Redis, Celery, WebSockets · **Security:** JWT, OAuth, OTP, RBAC, rate limiting, PII encryption
-- **DevOps:** Docker, Nginx, Cloudflare, Coolify, GitHub Actions · **Observability:** OpenTelemetry, Prometheus, Grafana, Loki
+- **DevOps:** Docker, Nginx, Cloudflare, Coolify, GitHub Actions · **Observability:** OpenTelemetry, Prometheus, Grafana, Loki, Locust
 - **Mobile:** Flet, Flutter (a 2022 university notes app by hand; Rawdat Al-Mutoon AI-directed), Android builds, in-app updates, Arabic/RTL UI
 
 ---
