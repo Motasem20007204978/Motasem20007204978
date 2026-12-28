@@ -148,9 +148,6 @@ Every case study with architecture diagrams: [portfolio on GitHub](https://githu
 - **B.Sc. Software Engineering** — Al-Azhar University, Gaza (GPA: 85%+)
 - **Backend Development Training** — MAF Palestinian Consultative Center (6 months)
 - [**Python for Everybody**](https://www.coursera.org/share/935b5deae4c491c22ab977ea14873f04) — University of Michigan (Coursera)
-- **Google IT Automation with Python** — Google (Coursera)
-- **Meta Back-End Developer** — Meta (Coursera)
-- **Data Structures & Algorithms** — UC San Diego (Coursera)
 - [**Building with the Claude API**](https://verify.skilljar.com/c/7pjm9bkr5vpc) — Anthropic
 - [**AI Fluency: Framework & Foundations**](https://verify.skilljar.com/c/rbtxsfh355ko) — Anthropic
 - [**Claude 101**](https://verify.skilljar.com/c/kvacz8adzvgq) — Anthropic
