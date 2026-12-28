@@ -85,16 +85,12 @@ I use AI coding tools to move faster and review every output myself for logic, s
 
 > **5.0 ★ from 7 reviews on [Khamsat](https://khamsat.com/user/motasem_anwar/reviews)** (quoted in the original Arabic)
 
-<div dir="rtl">
-
 | | |
 |---|---|
-| «فاهم وأمين ومحترف في موضوع django apis. أنصح به بشدة» | — Yousef Z. |
-| «شغل احترافي وشخص امين اشكرك جدا جدا» | — Munzer K. |
-| «شخص طيب ومتعاون وفاهم في عمله» | — سلطان ا. |
-| «الله يعطيه العافية خدمة سريعة وممتازة» | — Itana C. |
-
-</div>
+| <span dir="rtl">«فاهم وأمين ومحترف في موضوع django apis. أنصح به بشدة»</span> | — Yousef Z. |
+| <span dir="rtl">«شغل احترافي وشخص امين اشكرك جدا جدا»</span> | — Munzer K. |
+| <span dir="rtl">«شخص طيب ومتعاون وفاهم في عمله»</span> | — سلطان ا. |
+| <span dir="rtl">«الله يعطيه العافية خدمة سريعة وممتازة»</span> | — Itana C. |
 
 ---
 
