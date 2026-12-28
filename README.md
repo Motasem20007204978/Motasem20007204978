@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="assets/motasem.png" width="160" alt="Motasem Al-Mobayyed" />
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:0b1411,100:3ddc97&text=Motasem%20Al-Mobayyed&fontColor=e8efe9&fontSize=42&fontAlignY=38&desc=Backend%20Engineer%20%C2%B7%20System%20Design%20%C2%B7%20Python%20%26%20Django&descAlignY=62&descSize=16" alt="Motasem Al-Mobayyed: Backend Engineer, System Design, Python and Django" width="100%" />
 </p>
 
@@ -21,6 +25,8 @@
   <a href="https://mostaql.com/u/Motasem2000">Mostaql</a> ·
   <a href="https://www.forlanso.com/ar/motasem-al-mobayyed">Forlanso</a> ·
   <a href="https://www.fiverr.com/s/YLeq3vl">Fiverr</a> ·
+  <a href="https://brightgaza.com/talents/5515">Bright Gaza</a> ·
+  <a href="https://baaeed.com/u/motasem_anwar">Baaeed</a> ·
   <a href="https://www.hackerrank.com/eng_motasem2000">HackerRank</a> ·
   <a href="https://x.com/m3tsm_anwr">X</a>
 </p>
@@ -141,10 +147,12 @@ Every case study with architecture diagrams: [portfolio on GitHub](https://githu
 
 - **B.Sc. Software Engineering** — Al-Azhar University, Gaza (GPA: 85%+)
 - **Backend Development Training** — MAF Palestinian Consultative Center (6 months)
-- **Python for Everybody** — University of Michigan (Coursera)
-- **Google IT Automation with Python** — Google (Coursera)
-- **Meta Back-End Developer** — Meta (Coursera)
-- **Data Structures & Algorithms** — UC San Diego (Coursera)
+- [**Python for Everybody**](https://www.coursera.org/share/935b5deae4c491c22ab977ea14873f04) — University of Michigan (Coursera)
+- [**Building with the Claude API**](https://verify.skilljar.com/c/7pjm9bkr5vpc) — Anthropic
+- [**AI Fluency: Framework & Foundations**](https://verify.skilljar.com/c/rbtxsfh355ko) — Anthropic
+- [**Claude 101**](https://verify.skilljar.com/c/kvacz8adzvgq) — Anthropic
+- [**Claude Code 101**](https://verify.skilljar.com/c/573mvfkd2jov) — Anthropic
+- [**AI Coding (Beginner)**](https://taqat.academy/verify/TQ-2026-01162) — Taqat Academy
 
 ---
 
