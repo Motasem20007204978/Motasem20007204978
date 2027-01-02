@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Motasem Al-Mobayyed, Software Engineer, Backend and AI Integrations" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Motasem Al-Mobayyed, Software Engineer, Backend, System Design and AI Integrations" width="100%"></p>
 
 <p align="center">
 <a href="https://motasem20007204978.github.io/en/"><img src="https://img.shields.io/badge/Portfolio-1f7a55?style=for-the-badge" alt="Portfolio"></a>
@@ -7,12 +7,13 @@
 <a href="mailto:motasemalmobayyed@gmail.com"><img src="https://img.shields.io/badge/Email-555555?style=for-the-badge" alt="Email"></a>
 </p>
 
-I take a problem from the first question to a running system: requirements, database design, API, deployment and monitoring. I focus on **backend systems and AI integrations**. Python and Django are my strongest tools; I move to other stacks on engineering fundamentals, and I review everything AI tools write for me.
+I take a problem from the first question to a running system: requirements, database design, API, deployment and monitoring. I focus on **backend systems, system design and AI integrations**. Python and Django are my strongest tools; I move to other stacks on engineering fundamentals, and I review everything AI tools write for me.
 
 📍 Gaza, Palestine · Remote · Open to contract and full-time work
 
 ## What I do
 
+- **System design**: caching and invalidation, concurrency control, idempotency and graceful degradation, applied in the school platform
 - **APIs and backends**: REST APIs with auth, roles, caching and background jobs
 - **AI integrations**: LLM features and MCP servers where a person approves what gets published
 - **Deploy and monitor**: Docker, Nginx, HTTPS, Prometheus, Grafana and alerts
