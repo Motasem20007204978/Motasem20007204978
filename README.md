@@ -13,12 +13,10 @@ I take a problem from the first question to a running system: requirements, data
 
 ## What I do
 
-| | |
-|---|---|
-| **APIs and backends** | REST APIs with auth, roles, caching and background jobs |
-| **AI integrations** | LLM features and MCP servers where a person approves what gets published |
-| **Deploy and monitor** | Docker, Nginx, HTTPS, Prometheus, Grafana and alerts |
-| **Data and automation** | Web scraping (100,000+ records in one project), Telegram bots, WhatsApp Flows |
+- **APIs and backends**: REST APIs with auth, roles, caching and background jobs
+- **AI integrations**: LLM features and MCP servers where a person approves what gets published
+- **Deploy and monitor**: Docker, Nginx, HTTPS, Prometheus, Grafana and alerts
+- **Data and automation**: Web scraping (100,000+ records in one project), Telegram bots, WhatsApp Flows
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
